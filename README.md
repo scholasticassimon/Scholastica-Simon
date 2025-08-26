@@ -2,7 +2,6 @@
 <h1 align="center">Hi 👋, I'm Scholastica Simon</h1>
 <h3 align="center">I am a passionate Data Analyst</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=scholasticasimon" alt="scholasticasimon" /></a> </p>
 
 [Scholastica Simon](https://www.linkedin.com/in/scholasticasimon) is a data analyst with one year of hands-on experience in data sourcing, reporting, and transforming complex datasets into actionable insights. I specialize in identifying trends, optimizing performance, and enabling data-informed strategies that drive business growth. Skilled in Excel, SQL, Power BI, Python, and Google Sheets. Passionate about data storytelling and committed to continuous learning.
 
